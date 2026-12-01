@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "artifact_path": "",
+  "summary": "",
+  "questions": [],
+  "limitations": [],
+  "session_id": "7c1f320b-c9e7-4193-b142-358fe21c1abb",
+  "cost_usd": 0.0,
+  "num_turns": 0,
+  "model": "claude-sonnet-5-5",
+  "error": "ResultError: Claude Code returned an error result: Invalid API key \u00b7 Fix external API key (exit code: 1)",
+  "usage": {},
+  "reads_outside": []
+}

@@ -33,14 +33,14 @@
     },
     {
       "source": "teams",
-      "last_sync_at": "2026-11-30T16:54:04.354504+00:00",
-      "last_ok_at": "2026-11-30T16:54:04.354504+00:00",
+      "last_sync_at": "2026-12-01T18:24:31.011549+00:00",
+      "last_ok_at": "2026-12-01T18:24:31.011549+00:00",
       "last_error": "",
-      "age_seconds": 13.6,
+      "age_seconds": 12.5,
       "stale": false,
       "status": "fresh",
       "open_reconciliations": 0,
-      "note": "teams: last synchronised 2026-11-30T16:54:04.354504+00:00 (13s ago, threshold 900s)"
+      "note": "teams: last synchronised 2026-12-01T18:24:31.011549+00:00 (12s ago, threshold 900s)"
     },
     {
       "source": "ado",
@@ -81,18 +81,16 @@
   "branch": "feature/INT-20261130-c1d2-status-page",
   "stage": "intent",
   "gate": "G0",
-  "status": "blocked",
-  "waiting_on": "the product owner (blocked at G0)",
+  "status": "active",
+  "waiting_on": "the product owner's decision on intent (gate G0)",
   "versions": {},
   "policy_version": "policy@cb4ae95dd8e6",
   "pull_request": "",
   "merge": {},
-  "findings": [
-    "Previous attempt ended failed: ResultError: Claude Code returned an error result: Invalid API key \u00b7 Fix external API key (exit code: 1)"
-  ],
+  "findings": [],
   "note": "",
-  "sessions": 4,
-  "cost_usd": 0.0,
+  "sessions": 6,
+  "cost_usd": 0.34,
   "decisions": [],
   "transitions": [],
   "evidence": [],
