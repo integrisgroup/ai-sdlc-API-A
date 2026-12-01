@@ -33,14 +33,14 @@
     },
     {
       "source": "teams",
-      "last_sync_at": "2026-12-01T18:24:31.011549+00:00",
-      "last_ok_at": "2026-12-01T18:24:31.011549+00:00",
+      "last_sync_at": "2026-12-01T19:20:07.418007+00:00",
+      "last_ok_at": "2026-12-01T19:20:07.418007+00:00",
       "last_error": "",
-      "age_seconds": 12.5,
+      "age_seconds": 18.4,
       "stale": false,
       "status": "fresh",
       "open_reconciliations": 0,
-      "note": "teams: last synchronised 2026-12-01T18:24:31.011549+00:00 (12s ago, threshold 900s)"
+      "note": "teams: last synchronised 2026-12-01T19:20:07.418007+00:00 (18s ago, threshold 900s)"
     },
     {
       "source": "ado",
@@ -83,15 +83,32 @@
   "gate": "G0",
   "status": "active",
   "waiting_on": "the product owner's decision on intent (gate G0)",
-  "versions": {},
+  "versions": {
+    "intent": 1
+  },
   "policy_version": "policy@cb4ae95dd8e6",
   "pull_request": "",
   "merge": {},
   "findings": [],
   "note": "",
-  "sessions": 6,
-  "cost_usd": 0.34,
-  "decisions": [],
+  "sessions": 8,
+  "cost_usd": 0.5926,
+  "decisions": [
+    {
+      "id": 1,
+      "gate": "G0",
+      "artifact_version": 1,
+      "actor": "Tarcisio Tangerina Gambin",
+      "role": "product_owner",
+      "decision": "reject",
+      "authorised": 1,
+      "reason": "Github link is not working. Commit and push it again.",
+      "at": "2026-12-01T19:19:57+00:00",
+      "policy_version": "policy@cb4ae95dd8e6",
+      "expires_at": "2026-12-08T18:24:43+00:00",
+      "grammar": "formal"
+    }
+  ],
   "transitions": [],
   "evidence": [],
   "invalidations": [],

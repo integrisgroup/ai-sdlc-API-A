@@ -1,0 +1,1 @@
+{"actor": "Tarcisio Tangerina Gambin", "artifact_version": 1, "at": "2026-12-01T19:19:57+00:00", "authorised": 1, "decision": "reject", "expires_at": "2026-12-08T18:24:43+00:00", "gate": "G0", "grammar": "formal", "id": 1, "kind": "decision", "policy_version": "policy@cb4ae95dd8e6", "reason": "Github link is not working. Commit and push it again.", "role": "product_owner"}

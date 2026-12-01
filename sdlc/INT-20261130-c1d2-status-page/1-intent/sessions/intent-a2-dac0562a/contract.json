@@ -1,0 +1,35 @@
+{
+  "intent_id": "INT-20261130-c1d2",
+  "stage": "intent",
+  "skill": "sdlc-intent",
+  "objective": "intent for INT-20261130-c1d2",
+  "cwd": "/home/azureuser/ai-sdlc-API-A/sdlc/INT-20261130-c1d2-status-page/1-intent",
+  "add_dirs": [
+    "/home/azureuser/ai-sdlc-API-A"
+  ],
+  "inputs": {
+    "intent": "intent@v1"
+  },
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "max_turns": 60,
+  "max_budget_usd": 6.0,
+  "allowed_tools": [
+    "Read",
+    "Write",
+    "Edit",
+    "Glob",
+    "Grep",
+    "Agent"
+  ],
+  "disallowed_tools": [
+    "Bash",
+    "WebFetch",
+    "WebSearch"
+  ],
+  "skills": [
+    "integris-sdlc:sdlc-intent"
+  ],
+  "session_id": "dac0562a-5c99-4d11-a34d-9f9fe7e83ae8",
+  "policy_version": "policy@cb4ae95dd8e6"
+}
