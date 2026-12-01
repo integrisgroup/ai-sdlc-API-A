@@ -33,14 +33,14 @@
     },
     {
       "source": "teams",
-      "last_sync_at": "2026-12-01T19:20:07.418007+00:00",
-      "last_ok_at": "2026-12-01T19:20:07.418007+00:00",
+      "last_sync_at": "2026-12-01T20:19:42.789661+00:00",
+      "last_ok_at": "2026-12-01T20:19:42.789661+00:00",
       "last_error": "",
-      "age_seconds": 18.4,
+      "age_seconds": 8.9,
       "stale": false,
       "status": "fresh",
       "open_reconciliations": 0,
-      "note": "teams: last synchronised 2026-12-01T19:20:07.418007+00:00 (18s ago, threshold 900s)"
+      "note": "teams: last synchronised 2026-12-01T20:19:42.789661+00:00 (8s ago, threshold 900s)"
     },
     {
       "source": "ado",
@@ -84,15 +84,15 @@
   "status": "active",
   "waiting_on": "the product owner's decision on intent (gate G0)",
   "versions": {
-    "intent": 1
+    "intent": 2
   },
   "policy_version": "policy@cb4ae95dd8e6",
   "pull_request": "",
   "merge": {},
   "findings": [],
   "note": "",
-  "sessions": 8,
-  "cost_usd": 0.5926,
+  "sessions": 9,
+  "cost_usd": 0.7193,
   "decisions": [
     {
       "id": 1,
@@ -106,6 +106,20 @@
       "at": "2026-12-01T19:19:57+00:00",
       "policy_version": "policy@cb4ae95dd8e6",
       "expires_at": "2026-12-08T18:24:43+00:00",
+      "grammar": "formal"
+    },
+    {
+      "id": 2,
+      "gate": "G0",
+      "artifact_version": 2,
+      "actor": "Tarcisio Tangerina Gambin",
+      "role": "product_owner",
+      "decision": "reject",
+      "authorised": 1,
+      "reason": "the artifacts have not been created on github yet. Submit them again.",
+      "at": "2026-12-01T20:19:26+00:00",
+      "policy_version": "policy@cb4ae95dd8e6",
+      "expires_at": "2026-12-08T20:17:40+00:00",
       "grammar": "formal"
     }
   ],

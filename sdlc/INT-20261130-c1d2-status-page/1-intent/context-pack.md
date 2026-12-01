@@ -9,3 +9,4 @@ Built from the approved artifacts by the supervisor. Ids are stable; cite them, 
 - intent Q Q4 asked "Is the status page a visual web page that people open in a browser, or a machine-readable " → Tarcisio Tangerina Gambin: a status endpoint is more than enough. We can plug a webapp there later on
 - intent Q Q5 asked "Are there any dates, regulatory or customer commitments, must-use or must-not-use items, o" → Tarcisio Tangerina Gambin: no
 - G0 reject by Tarcisio Tangerina Gambin on v1: Github link is not working. Commit and push it again.
+- G0 reject by Tarcisio Tangerina Gambin on v2: the artifacts have not been created on github yet. Submit them again.
