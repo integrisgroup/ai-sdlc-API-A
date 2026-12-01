@@ -1,0 +1,36 @@
+{
+  "intent_id": "INT-20261130-c1d2",
+  "stage": "design",
+  "skill": "sdlc-design",
+  "objective": "design for INT-20261130-c1d2",
+  "cwd": "/home/azureuser/ai-sdlc-API-A/sdlc/INT-20261130-c1d2-status-page/3-design",
+  "add_dirs": [
+    "/home/azureuser/ai-sdlc-API-A"
+  ],
+  "inputs": {
+    "intent": "intent@v3",
+    "requirements": "requirements@v1"
+  },
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "max_turns": 60,
+  "max_budget_usd": 6.0,
+  "allowed_tools": [
+    "Read",
+    "Write",
+    "Edit",
+    "Glob",
+    "Grep",
+    "Agent"
+  ],
+  "disallowed_tools": [
+    "Bash",
+    "WebFetch",
+    "WebSearch"
+  ],
+  "skills": [
+    "integris-sdlc:sdlc-design"
+  ],
+  "session_id": "1831a288-6391-4e74-b363-53832c6b09da",
+  "policy_version": "policy@cb4ae95dd8e6"
+}

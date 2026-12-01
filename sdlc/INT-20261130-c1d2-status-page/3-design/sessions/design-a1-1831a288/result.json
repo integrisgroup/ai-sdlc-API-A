@@ -1,0 +1,55 @@
+{
+  "status": "implemented",
+  "artifact_path": "spec.md",
+  "summary": "spec.md designs the status endpoint on the existing GET /healthz with 7 design items: the handler moves to src/app.js so tests can inject a fake probe, a read-only probeStore() in src/tasks.js does the 'SELECT 1'-style read of the in-memory store, /healthz answers 200 when the read succeeds and 503 with no error detail when it fails (no-store, no cached result), the existing catch-all keeps answering 404 for POST/PUT/DELETE, and the contract moves from 1.0.0 to 1.1.0 (openapi info.version and contractVersion() change together, so the protected intent test keeps passing). The conflict between NFR input NI-1 ('all routes authenticated') and REQ-5 (open /healthz) is not relaxed silently: it is raised as Exceptions EX-1 (/healthz) and EX-2 (the existing open /tasks routes) for the architect to accept at G2, with brownfield mismatches, protected contracts and files, and a test line for every REQ and NFR listed.",
+  "questions": [],
+  "limitations": [
+    "NFR-3 (nfr-input.md NI-1, all routes authenticated) is not met by this design version. It depends on the architect accepting Exceptions EX-1 and EX-2 at G2. Neither exception has a calendar expiry, because the sign-in feature has no date, and the spec asks the architect to set one.",
+    "NFR-1 (OpenTelemetry), NFR-2 (blue-green), NFR-4, NFR-5 and NFR-7 are model-proposed, because the requirements state no NEED-n. NFR-1 brings in the first runtime dependency (@opentelemetry/api), a package-lock.json and an `npm ci --omit=dev` step in the Dockerfile. The architect may strike it, which removes TDD-5 and nothing else.",
+    "No SDK or exporter is registered for OpenTelemetry, and the blue-green deployment target is not defined in the repository. NFR-2 can only be checked by the platform release step.",
+    "The in-memory probe can in practice only fail when the store module is broken. The likeliest real outage, an unguarded JSON.parse in POST /tasks (src/server.js line 41) that stops the process, is recorded as an accepted limitation and recommended for a follow-up intent.",
+    "The /healthz 200 body (including the stale repo value 'joshclements518/gh-cc-test-api' and the sha) is kept unchanged and listed as protected, because its callers are unknown. What anonymous callers must never see is still an open question for the product owner.",
+    "The Intent Test configuration in project.md (acceptance and intent_test_file are commented out, and the default is pytest) does not fit this Node-only repository. QE must set them at the plan stage.",
+    "The spec-reviewer ran one round, and its blocking and should-fix findings were addressed. ADRs: none written, because no choice met all four tests."
+  ],
+  "session_id": "1831a288-6391-4e74-b363-53832c6b09da",
+  "cost_usd": 1.0707157999999999,
+  "num_turns": 42,
+  "model": "claude-opus-5-5",
+  "error": "",
+  "usage": {
+    "input_tokens": 22,
+    "cache_creation_input_tokens": 72308,
+    "cache_read_input_tokens": 425823,
+    "output_tokens": 27064,
+    "output_tokens_details": {
+      "thinking_tokens": 9536
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 72308
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1119,
+        "cache_read_input_tokens": 64982,
+        "cache_creation_input_tokens": 7326,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 7326,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "reads_outside": []
+}

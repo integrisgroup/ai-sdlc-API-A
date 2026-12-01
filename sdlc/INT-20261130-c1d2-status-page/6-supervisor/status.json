@@ -33,14 +33,14 @@
     },
     {
       "source": "teams",
-      "last_sync_at": "2026-12-01T20:45:42.900682+00:00",
-      "last_ok_at": "2026-12-01T20:45:42.900682+00:00",
+      "last_sync_at": "2026-12-01T20:57:51.966465+00:00",
+      "last_ok_at": "2026-12-01T20:57:51.966465+00:00",
       "last_error": "",
-      "age_seconds": 3.8,
+      "age_seconds": 12.7,
       "stale": false,
       "status": "fresh",
       "open_reconciliations": 0,
-      "note": "teams: last synchronised 2026-12-01T20:45:42.900682+00:00 (3s ago, threshold 900s)"
+      "note": "teams: last synchronised 2026-12-01T20:57:51.966465+00:00 (12s ago, threshold 900s)"
     },
     {
       "source": "ado",
@@ -79,20 +79,21 @@
   "intent": "INT-20261130-c1d2",
   "project": "ai-sdlc-API-A",
   "branch": "feature/INT-20261130-c1d2-status-page",
-  "stage": "requirements",
-  "gate": "G1",
+  "stage": "design",
+  "gate": "G2",
   "status": "active",
-  "waiting_on": "the product owner's decision on requirements (gate G1)",
+  "waiting_on": "the solution architect's decision on design (gate G2)",
   "versions": {
-    "intent": 3
+    "intent": 3,
+    "requirements": 1
   },
   "policy_version": "policy@cb4ae95dd8e6",
   "pull_request": "",
   "merge": {},
   "findings": [],
   "note": "",
-  "sessions": 12,
-  "cost_usd": 3.6219,
+  "sessions": 14,
+  "cost_usd": 5.9616,
   "decisions": [
     {
       "id": 1,
@@ -135,6 +136,20 @@
       "policy_version": "policy@cb4ae95dd8e6",
       "expires_at": "2026-12-08T20:19:51+00:00",
       "grammar": "formal"
+    },
+    {
+      "id": 4,
+      "gate": "G1",
+      "artifact_version": 1,
+      "actor": "Tarcisio Tangerina Gambin",
+      "role": "product_owner",
+      "decision": "approve",
+      "authorised": 1,
+      "reason": "",
+      "at": "2026-12-01T20:53:10+00:00",
+      "policy_version": "policy@cb4ae95dd8e6",
+      "expires_at": "2026-12-08T20:45:46+00:00",
+      "grammar": "formal"
     }
   ],
   "transitions": [
@@ -146,6 +161,15 @@
       "artifact_version": 3,
       "decision_id": 3,
       "at": "2026-12-01T20:26:33+00:00"
+    },
+    {
+      "transition_id": "T2",
+      "gate": "G1",
+      "from_stage": "requirements",
+      "to_stage": "design",
+      "artifact_version": 1,
+      "decision_id": 4,
+      "at": "2026-12-01T20:53:11+00:00"
     }
   ],
   "evidence": [],
