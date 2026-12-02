@@ -1,0 +1,52 @@
+{
+  "status": "implemented",
+  "artifact_path": "intent.md",
+  "summary": "I wrote intent.md on the template: a new API that lets a ship guest request a dinner reservation at the ship's restaurant. It is classified brownfield per project.md, and the product decisions the owner did not take are listed as ten open questions for the requirements grill.",
+  "questions": [],
+  "limitations": [
+    "The request is one sentence. Callers, guest identification, request details, confirmation flow, cancellation and success measure are all unstated and listed under Open questions, not decided.",
+    "The accountable owner is taken from project.md (jclements@integrisgroup.com), because the request gave no name.",
+    "The only repository present is an unrelated task inbox API (/tasks, OpenAPI 1.0.0), and project.md lists no repos. Whether the reservation API goes in this repository or a separate service is left for the architect.",
+    "The context pack's episodic memory covers a different intent (INT-20261130-c1d2, G0 and G2 decisions). I treated it as background data and it did not affect this draft."
+  ],
+  "session_id": "f3cb3949-7a9d-417d-8a67-0c30b30028f0",
+  "cost_usd": 0.12150450000000002,
+  "num_turns": 11,
+  "model": "claude-sonnet-5-5",
+  "error": "",
+  "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 33673,
+    "cache_read_input_tokens": 110576,
+    "output_tokens": 2610,
+    "output_tokens_details": {
+      "thinking_tokens": 316
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 33673
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 454,
+        "cache_read_input_tokens": 31959,
+        "cache_creation_input_tokens": 1714,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 1714,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "reads_outside": []
+}
