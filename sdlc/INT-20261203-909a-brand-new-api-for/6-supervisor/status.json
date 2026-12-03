@@ -1,0 +1,100 @@
+{
+  "ci_view": {
+    "intent_id": "INT-20261203-909a",
+    "sha": null,
+    "set_at": null,
+    "ci": "awaiting-ci",
+    "ci_status": null,
+    "ci_received_at": null,
+    "why": []
+  },
+  "freshness": [
+    {
+      "source": "ci",
+      "last_sync_at": null,
+      "last_ok_at": null,
+      "last_error": "",
+      "age_seconds": null,
+      "stale": true,
+      "status": "stale",
+      "open_reconciliations": 0,
+      "note": "ci: never synchronised"
+    },
+    {
+      "source": "github-review",
+      "last_sync_at": null,
+      "last_ok_at": null,
+      "last_error": "",
+      "age_seconds": null,
+      "stale": true,
+      "status": "stale",
+      "open_reconciliations": 0,
+      "note": "github-review: never synchronised"
+    },
+    {
+      "source": "teams",
+      "last_sync_at": "2026-12-03T16:13:19.758429+00:00",
+      "last_ok_at": "2026-12-03T16:13:19.758429+00:00",
+      "last_error": "",
+      "age_seconds": 3.3,
+      "stale": false,
+      "status": "fresh",
+      "open_reconciliations": 0,
+      "note": "teams: last synchronised 2026-12-03T16:13:19.758429+00:00 (3s ago, threshold 900s)"
+    },
+    {
+      "source": "ado",
+      "last_sync_at": "2026-12-03T00:42:25.742606+00:00",
+      "last_ok_at": null,
+      "last_error": "Error retrieving work item type: TF400813: The user 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa' is not authorized to access this resource.",
+      "age_seconds": null,
+      "stale": true,
+      "status": "stale",
+      "open_reconciliations": 0,
+      "note": "ado: last synchronised 2026-12-03T00:42:25.742606+00:00, last good None"
+    },
+    {
+      "source": "deploy",
+      "last_sync_at": null,
+      "last_ok_at": null,
+      "last_error": "",
+      "age_seconds": null,
+      "stale": true,
+      "status": "stale",
+      "open_reconciliations": 0,
+      "note": "deploy: never synchronised"
+    },
+    {
+      "source": "git",
+      "last_sync_at": null,
+      "last_ok_at": null,
+      "last_error": "",
+      "age_seconds": null,
+      "stale": true,
+      "status": "stale",
+      "open_reconciliations": 0,
+      "note": "git: never synchronised"
+    }
+  ],
+  "intent": "INT-20261203-909a",
+  "project": "ai-sdlc-API-A",
+  "branch": "feature/INT-20261203-909a-brand-new-api-for",
+  "stage": "intent",
+  "gate": "G0",
+  "status": "active",
+  "waiting_on": "the product owner's decision on intent (gate G0)",
+  "versions": {},
+  "policy_version": "policy@265a05fdba8b",
+  "pull_request": "",
+  "merge": {},
+  "findings": [],
+  "note": "",
+  "sessions": 1,
+  "cost_usd": 0.1219,
+  "decisions": [],
+  "transitions": [],
+  "evidence": [],
+  "invalidations": [],
+  "incidents": [],
+  "components": ""
+}
