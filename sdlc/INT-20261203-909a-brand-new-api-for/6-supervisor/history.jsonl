@@ -1,0 +1,2 @@
+{"actor": "Josh Clements", "artifact_version": 1, "at": "2026-12-03T16:16:50+00:00", "authorised": 1, "decision": "approve", "expires_at": "2026-12-10T16:13:24+00:00", "gate": "G0", "grammar": "formal", "id": 16, "kind": "decision", "policy_version": "policy@265a05fdba8b", "reason": "", "role": "product_owner"}
+{"artifact_version": 1, "at": "2026-12-03T16:16:51+00:00", "decision_id": 16, "from_stage": "intent", "gate": "G0", "kind": "transition", "to_stage": "requirements", "transition_id": "T1"}

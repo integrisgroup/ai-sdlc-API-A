@@ -33,14 +33,14 @@
     },
     {
       "source": "teams",
-      "last_sync_at": "2026-12-03T16:13:19.758429+00:00",
-      "last_ok_at": "2026-12-03T16:13:19.758429+00:00",
+      "last_sync_at": "2026-12-03T16:23:38.200032+00:00",
+      "last_ok_at": "2026-12-03T16:23:38.200032+00:00",
       "last_error": "",
-      "age_seconds": 3.3,
+      "age_seconds": 5.8,
       "stale": false,
       "status": "fresh",
       "open_reconciliations": 0,
-      "note": "teams: last synchronised 2026-12-03T16:13:19.758429+00:00 (3s ago, threshold 900s)"
+      "note": "teams: last synchronised 2026-12-03T16:23:38.200032+00:00 (5s ago, threshold 900s)"
     },
     {
       "source": "ado",
@@ -79,20 +79,47 @@
   "intent": "INT-20261203-909a",
   "project": "ai-sdlc-API-A",
   "branch": "feature/INT-20261203-909a-brand-new-api-for",
-  "stage": "intent",
-  "gate": "G0",
+  "stage": "requirements",
+  "gate": "G1",
   "status": "active",
-  "waiting_on": "the product owner's decision on intent (gate G0)",
-  "versions": {},
+  "waiting_on": "the product owner's decision on requirements (gate G1)",
+  "versions": {
+    "intent": 1
+  },
   "policy_version": "policy@265a05fdba8b",
   "pull_request": "",
   "merge": {},
   "findings": [],
   "note": "",
-  "sessions": 1,
-  "cost_usd": 0.1219,
-  "decisions": [],
-  "transitions": [],
+  "sessions": 4,
+  "cost_usd": 2.1132,
+  "decisions": [
+    {
+      "id": 16,
+      "gate": "G0",
+      "artifact_version": 1,
+      "actor": "Josh Clements",
+      "role": "product_owner",
+      "decision": "approve",
+      "authorised": 1,
+      "reason": "",
+      "at": "2026-12-03T16:16:50+00:00",
+      "policy_version": "policy@265a05fdba8b",
+      "expires_at": "2026-12-10T16:13:24+00:00",
+      "grammar": "formal"
+    }
+  ],
+  "transitions": [
+    {
+      "transition_id": "T1",
+      "gate": "G0",
+      "from_stage": "intent",
+      "to_stage": "requirements",
+      "artifact_version": 1,
+      "decision_id": 16,
+      "at": "2026-12-03T16:16:51+00:00"
+    }
+  ],
   "evidence": [],
   "invalidations": [],
   "incidents": [],

@@ -4,23 +4,23 @@ Written by the SDLC supervisor from its records; do not edit by hand. The record
 
 | | |
 |---|---|
-| Stage | intent (G0) |
+| Stage | requirements (G1) |
 | Status | active |
-| Waiting on | the product owner's decision on intent (gate G0) |
+| Waiting on | the product owner's decision on requirements (gate G1) |
 | Branch | `feature/INT-20261203-909a-brand-new-api-for` |
-| Versions | - |
+| Versions | intent v1 |
 | Policy | policy@265a05fdba8b |
 | Pull request | - |
 | Merge | - into - |
 | CI for the candidate | awaiting-ci |
-| Agent sessions | 1 ($0.12) |
+| Agent sessions | 4 ($2.11) |
 
 ## Source freshness
 | Source | Status | Last good | Last error |
 |---|---|---|---|
 | ci | stale (stale) | never | - |
 | github-review | stale (stale) | never | - |
-| teams | fresh | 2026-12-03T16:13:19.758429+00:00 | - |
+| teams | fresh | 2026-12-03T16:23:38.200032+00:00 | - |
 | ado | stale (stale) | never | Error retrieving work item type: TF400813: The user 'aaaaaaaa-aaaa-aaaa-aaaa-aaa |
 | deploy | stale (stale) | never | - |
 | git | stale (stale) | never | - |
@@ -28,12 +28,12 @@ Written by the SDLC supervisor from its records; do not edit by hand. The record
 ## Decisions
 | # | Gate | Version | Decision | By | Counted | At |
 |---|---|---|---|---|---|---|
-| - | | | | | | |
+| 16 | G0 | v1 | approve | Josh Clements (product_owner) | yes | 2026-12-03T16:16:50+00:00 |
 
 ## Transitions
 | Id | Gate | From → to | Version | Decision | At |
 |---|---|---|---|---|---|
-| - | | | | | |
+| T1 | G0 | intent → requirements | 1 | 16 | 2026-12-03T16:16:51+00:00 |
 
 ## Evidence
 | # | Commit | Kind | Status | Producer | Current |
