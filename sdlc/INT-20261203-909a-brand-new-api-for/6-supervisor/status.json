@@ -33,14 +33,14 @@
     },
     {
       "source": "teams",
-      "last_sync_at": "2026-12-03T16:23:38.200032+00:00",
-      "last_ok_at": "2026-12-03T16:23:38.200032+00:00",
+      "last_sync_at": "2026-12-03T16:46:40.525588+00:00",
+      "last_ok_at": "2026-12-03T16:46:40.525588+00:00",
       "last_error": "",
-      "age_seconds": 5.8,
+      "age_seconds": 9.1,
       "stale": false,
       "status": "fresh",
       "open_reconciliations": 0,
-      "note": "teams: last synchronised 2026-12-03T16:23:38.200032+00:00 (5s ago, threshold 900s)"
+      "note": "teams: last synchronised 2026-12-03T16:46:40.525588+00:00 (9s ago, threshold 900s)"
     },
     {
       "source": "ado",
@@ -79,20 +79,21 @@
   "intent": "INT-20261203-909a",
   "project": "ai-sdlc-API-A",
   "branch": "feature/INT-20261203-909a-brand-new-api-for",
-  "stage": "requirements",
-  "gate": "G1",
+  "stage": "design",
+  "gate": "G2",
   "status": "active",
-  "waiting_on": "the product owner's decision on requirements (gate G1)",
+  "waiting_on": "the solution architect's decision on design (gate G2)",
   "versions": {
-    "intent": 1
+    "intent": 1,
+    "requirements": 1
   },
   "policy_version": "policy@265a05fdba8b",
   "pull_request": "",
   "merge": {},
   "findings": [],
   "note": "",
-  "sessions": 4,
-  "cost_usd": 2.1132,
+  "sessions": 7,
+  "cost_usd": 11.4482,
   "decisions": [
     {
       "id": 16,
@@ -107,6 +108,20 @@
       "policy_version": "policy@265a05fdba8b",
       "expires_at": "2026-12-10T16:13:24+00:00",
       "grammar": "formal"
+    },
+    {
+      "id": 17,
+      "gate": "G1",
+      "artifact_version": 1,
+      "actor": "Josh Clements",
+      "role": "product_owner",
+      "decision": "approve",
+      "authorised": 1,
+      "reason": "",
+      "at": "2026-12-03T16:28:57+00:00",
+      "policy_version": "policy@265a05fdba8b",
+      "expires_at": "2026-12-10T16:23:45+00:00",
+      "grammar": "formal"
     }
   ],
   "transitions": [
@@ -118,6 +133,15 @@
       "artifact_version": 1,
       "decision_id": 16,
       "at": "2026-12-03T16:16:51+00:00"
+    },
+    {
+      "transition_id": "T2",
+      "gate": "G1",
+      "from_stage": "requirements",
+      "to_stage": "design",
+      "artifact_version": 1,
+      "decision_id": 17,
+      "at": "2026-12-03T16:28:58+00:00"
     }
   ],
   "evidence": [],
